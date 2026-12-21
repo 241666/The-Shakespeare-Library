@@ -1,0 +1,258 @@
+
+/* =================================
+   THE SHAKESPEARE LIBRARY
+   Dark Academia Theme
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600&display=swap');
+
+/* 基本設定 */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #11110f;
+  --surface: #1b1a17;
+  --gold: #c6a96b;
+  --light-gold: #e2d1a5;
+  --text: #e8e1d3;
+  --muted: #a69d8d;
+  --border: rgba(198, 169, 107, 0.25);
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: 'Cormorant Garamond', 'Noto Serif TC', serif;
+  line-height: 1.7;
+}
+
+/* 導覽列 */
+
+.navbar {
+  width: 100%;
+  min-height: 82px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  background: rgba(17, 17, 15, 0.96);
+}
+
+.logo {
+  color: var(--light-gold);
+  text-decoration: none;
+  font-size: 19px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+nav {
+  display: flex;
+  gap: 35px;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 17px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+/* 首頁主視覺 */
+
+.hero {
+  min-height: 690px;
+  padding: 120px 20px 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(115, 91, 52, 0.16),
+      transparent 65%
+    );
+}
+
+.eyebrow,
+.section-label {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(55px, 9vw, 105px);
+  line-height: 0.95;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.hero-description {
+  color: var(--muted);
+  font-size: 20px;
+  margin-top: 35px;
+  max-width: 550px;
+}
+
+.explore-button {
+  margin-top: 45px;
+  padding: 14px 32px;
+  border: 1px solid var(--gold);
+  color: var(--light-gold);
+  text-decoration: none;
+  letter-spacing: 2px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.explore-button:hover {
+  background: var(--gold);
+  color: var(--background);
+}
+
+.hero-note {
+  margin-top: 70px;
+  color: #777064;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+/* 內容區域 */
+
+.section {
+  padding: 110px 12%;
+  text-align: center;
+}
+
+.section h2 {
+  color: var(--light-gold);
+  font-size: 48px;
+  font-weight: 400;
+  margin-bottom: 25px;
+}
+
+.section > p:not(.section-label) {
+  color: var(--muted);
+  font-size: 19px;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.about {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+/* A-Z 字母區 */
+
+.vocabulary {
+  padding-bottom: 130px;
+}
+
+.alphabet {
+  max-width: 850px;
+  margin: 55px auto 35px;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 15px;
+}
+
+.alphabet a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1;
+  border: 1px solid var(--border);
+  color: var(--light-gold);
+  text-decoration: none;
+  font-size: 25px;
+  transition: 0.3s;
+}
+
+.alphabet a:hover {
+  background: var(--gold);
+  color: var(--background);
+  transform: translateY(-4px);
+}
+
+.coming-soon {
+  color: var(--gold) !important;
+  font-size: 12px !important;
+  letter-spacing: 3px;
+  margin-top: 35px !important;
+}
+
+/* 頁尾 */
+
+footer {
+  padding: 35px 20px;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+footer p:first-child {
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+/* 手機版排版 */
+
+@media (max-width: 650px) {
+  .navbar {
+    padding: 20px 5%;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    gap: 20px;
+  }
+
+  .hero {
+    min-height: 570px;
+    padding: 90px 20px;
+  }
+
+  .hero-description {
+    font-size: 17px;
+  }
+
+  .section {
+    padding: 80px 7%;
+  }
+
+  .section h2 {
+    font-size: 38px;
+  }
+
+  .alphabet {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+}
