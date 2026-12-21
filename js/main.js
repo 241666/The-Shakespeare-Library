@@ -30,7 +30,6 @@ function showWord(letter) {
           class="word-image"
           src="${wordData.image}"
           alt="${wordData.word}"
-          onerror="this.outerHTML='<div class=&quot;word-image-placeholder&quot;>IMAGE COMING SOON</div>'"
         >
       </div>
 
